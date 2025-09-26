@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>first</title>
+    <style>
+        body { font-family: Arial; max-width: 800px; margin: 0 auto; padding: 20px; }
+    </style>
+</head>
+<body>
+    <h1>to李</h1>
+    <p>文字</p>
+    <!-- 直接替换这里的文字即可 -->
+</body>
+</html>
